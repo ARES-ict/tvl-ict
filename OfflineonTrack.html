@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Offline On Track</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+
+/* ========== GLOBAL ========== */
+body {
+    margin: 0;
+    font-family: 'Orbitron', sans-serif;
+    background: linear-gradient(180deg, #05010d, #020617);
+    color: #e5e7eb;
+}
+.glow { text-shadow: 0 0 5px #38bdf8, 0 0 15px #6366f1; }
+
+/* ========== HEADER ========== */
+header {
+    text-align: center;
+    padding: 80px 20px;
+    border-bottom: 2px solid #38bdf8;
+}
+header h1 { font-size: clamp(2.5rem,6vw,4rem); color: #38bdf8; }
+header p { font-size: clamp(1rem,3.5vw,1.3rem); }
+
+/* ========== INTRO ========== */
+section.intro {
+    padding: 50px 8%;
+    background: rgba(2,6,23,0.9);
+    border-radius: 25px;
+    margin: 40px auto;
+    box-shadow: 0 0 40px rgba(56,189,248,0.25);
+}
+
+/* ========== GADGET ANIMATION ========== */
+.gadget-animation {
+    position: relative;
+    height: 250px;
+    margin-top: 30px;
+    overflow: hidden;
+}
+.gadget {
+    position: absolute;
+    font-size: 3rem;
+    animation: floatGadget 8s infinite ease-in-out;
+    cursor: pointer;
+    filter: drop-shadow(0 0 15px #38bdf8);
+}
+.gadget:nth-child(1){ left:10%; animation-delay:0s; }
+.gadget:nth-child(2){ left:30%; animation-delay:1.5s; }
+.gadget:nth-child(3){ left:50%; animation-delay:3s; }
+.gadget:nth-child(4){ left:70%; animation-delay:4.5s; }
+.gadget:nth-child(5){ left:90%; animation-delay:6s; }
+
+@keyframes floatGadget {
+    0% { transform: translateY(200px) rotate(0deg); opacity:0; }
+    50% { opacity:1; }
+    100% { transform: translateY(-100px) rotate(360deg); opacity:0; }
+}
+
+/* ========== EPISODE ========== */
+section.episode {
+    background: rgba(2,6,23,0.95);
+    border-radius: 25px;
+    padding: 40px;
+    margin: 40px auto;
+    box-shadow: 0 0 50px rgba(99,102,241,0.35);
+}
+.episode h2 { color: #a5b4fc; }
+.video-container {
+    width: 100%;
+    max-width: 1600px;
+    margin: 25px auto;
+    display: flex;
+    justify-content: center;
+}
+video {
+    width: 100%;
+    max-width: 1600px;
+    height: auto;
+    border: 2px solid #38bdf8;
+    border-radius: 15px;
+}
+
+/* ========== FOOTER ========== */
+footer {
+    text-align:center;
+    padding:30px;
+    opacity:0.7;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1 class="glow">Offline On Track</h1>
+    <p>Step into a space where technology and life find the perfect balance.</p>
+</header>
+
+<!-- INTRODUCTION -->
+<section class="intro">
+    <h2 class="glow">Introduction: Screen Time & Gadgets</h2>
+    <p> “Offline to On Track” is a student-created animated video that transforms research findings into relatable, real-life school scenarios. It will highlight how excessive screen time leads to distractions, poor sleep, and time mismanagement, while also showing how limiting screen use leads to better focus, improved health, and stronger academic performance.
+
+    </p>
+    <p><strong>Offline On Track</strong> helps you use technology mindfully — enjoy gadgets without being controlled by screens.</p>
+
+    <!-- Gadget Animation -->
+    <div class="gadget-animation">
+        <div class="gadget">📱</div>
+        <div class="gadget">💻</div>
+        <div class="gadget">🎧</div>
+        <div class="gadget">⌚</div>
+        <div class="gadget">🎮</div>
+    </div>
+</section>
+
+<!-- EPISODE VIDEO -->
+<section class="episode">
+    <h2 class="glow">Episode 1: Sample Video</h2>
+    <p>This episode introduces how screen time affects daily life and strategies to balance gadget usage.</p>
+
+    <div class="video-container">
+        <!-- COPY-PASTE YOUR VIDEO FILE INSIDE THE SRC ATTRIBUTE -->
+        <video controls>
+            <source src="animated.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+
+    <p>Learn tips to unplug, focus, and enjoy technology responsibly.</p>
+</section>
+
+<footer>
+    © 2026 OFFLINE ON TRACK • TVL-ICT • Ares
+</footer>
+
+</body>
+</html>
